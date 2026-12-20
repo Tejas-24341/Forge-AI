@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Forge
 
 Forge is an agentic AI platform that builds and hosts a complete online presence for a small
@@ -55,3 +56,6 @@ own keys. No credentials are stored in this repository.
 cd backend
 python tests/run_all.py
 ```
+=======
+# Forge-AI
+>>>>>>> def8d999788bb53fc3517c42414936a7c3a89ba6
